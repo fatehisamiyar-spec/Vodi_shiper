@@ -1,0 +1,11 @@
+{
+  "name": "vodiwalker",
+  "version": "27.3.0",
+  "private": true,
+  "description": "VodiWalker VPN panel — deploy wrapper for Prisma Compute (the application itself is Python; see README.md)",
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs"
+  }
+}
